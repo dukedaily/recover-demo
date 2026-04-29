@@ -1,0 +1,1247 @@
+{
+  "_format": "",
+  "paths": {
+    "artifacts": "out",
+    "build_infos": "out/build-info",
+    "sources": "src",
+    "tests": "test",
+    "scripts": "script",
+    "libraries": ["lib"]
+  },
+  "files": {
+    "lib/forge-std/src/Base.sol": {
+      "lastModificationDate": 1777431629951,
+      "contentHash": "057da15af4544b7a",
+      "interfaceReprHash": null,
+      "sourceName": "lib/forge-std/src/Base.sol",
+      "imports": [
+        "lib/forge-std/src/StdStorage.sol",
+        "lib/forge-std/src/Vm.sol"
+      ],
+      "versionRequirement": ">=0.8.13, <0.9.0",
+      "artifacts": {
+        "CommonBase": {
+          "0.8.30": {
+            "default": {
+              "path": "Base.sol/CommonBase.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        },
+        "ScriptBase": {
+          "0.8.30": {
+            "default": {
+              "path": "Base.sol/ScriptBase.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        },
+        "TestBase": {
+          "0.8.30": {
+            "default": {
+              "path": "Base.sol/TestBase.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/forge-std/src/Script.sol": {
+      "lastModificationDate": 1777431629951,
+      "contentHash": "f2808a0770d1b6a2",
+      "interfaceReprHash": null,
+      "sourceName": "lib/forge-std/src/Script.sol",
+      "imports": [
+        "lib/forge-std/src/Base.sol",
+        "lib/forge-std/src/StdChains.sol",
+        "lib/forge-std/src/StdCheats.sol",
+        "lib/forge-std/src/StdConstants.sol",
+        "lib/forge-std/src/StdJson.sol",
+        "lib/forge-std/src/StdMath.sol",
+        "lib/forge-std/src/StdStorage.sol",
+        "lib/forge-std/src/StdStyle.sol",
+        "lib/forge-std/src/StdUtils.sol",
+        "lib/forge-std/src/Vm.sol",
+        "lib/forge-std/src/console.sol",
+        "lib/forge-std/src/console2.sol",
+        "lib/forge-std/src/interfaces/IMulticall3.sol",
+        "lib/forge-std/src/safeconsole.sol"
+      ],
+      "versionRequirement": ">=0.8.13, <0.9.0",
+      "artifacts": {
+        "Script": {
+          "0.8.30": {
+            "default": {
+              "path": "Script.sol/Script.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/forge-std/src/StdChains.sol": {
+      "lastModificationDate": 1777431629951,
+      "contentHash": "e836b545de60c76c",
+      "interfaceReprHash": null,
+      "sourceName": "lib/forge-std/src/StdChains.sol",
+      "imports": ["lib/forge-std/src/Vm.sol"],
+      "versionRequirement": ">=0.8.13, <0.9.0",
+      "artifacts": {
+        "StdChains": {
+          "0.8.30": {
+            "default": {
+              "path": "StdChains.sol/StdChains.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/forge-std/src/StdCheats.sol": {
+      "lastModificationDate": 1777431629951,
+      "contentHash": "c501eea223f99dcd",
+      "interfaceReprHash": null,
+      "sourceName": "lib/forge-std/src/StdCheats.sol",
+      "imports": [
+        "lib/forge-std/src/StdStorage.sol",
+        "lib/forge-std/src/Vm.sol",
+        "lib/forge-std/src/console.sol",
+        "lib/forge-std/src/console2.sol"
+      ],
+      "versionRequirement": ">=0.8.13, <0.9.0",
+      "artifacts": {
+        "StdCheats": {
+          "0.8.30": {
+            "default": {
+              "path": "StdCheats.sol/StdCheats.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        },
+        "StdCheatsSafe": {
+          "0.8.30": {
+            "default": {
+              "path": "StdCheats.sol/StdCheatsSafe.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/forge-std/src/StdConstants.sol": {
+      "lastModificationDate": 1777431629952,
+      "contentHash": "6e64e3e0f1e270b1",
+      "interfaceReprHash": null,
+      "sourceName": "lib/forge-std/src/StdConstants.sol",
+      "imports": [
+        "lib/forge-std/src/Vm.sol",
+        "lib/forge-std/src/interfaces/IMulticall3.sol"
+      ],
+      "versionRequirement": ">=0.8.13, <0.9.0",
+      "artifacts": {
+        "StdConstants": {
+          "0.8.30": {
+            "default": {
+              "path": "StdConstants.sol/StdConstants.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/forge-std/src/StdJson.sol": {
+      "lastModificationDate": 1777431629952,
+      "contentHash": "deb75521f38fb99f",
+      "interfaceReprHash": null,
+      "sourceName": "lib/forge-std/src/StdJson.sol",
+      "imports": ["lib/forge-std/src/Vm.sol"],
+      "versionRequirement": ">=0.8.13, <0.9.0",
+      "artifacts": {
+        "stdJson": {
+          "0.8.30": {
+            "default": {
+              "path": "StdJson.sol/stdJson.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/forge-std/src/StdMath.sol": {
+      "lastModificationDate": 1777431629952,
+      "contentHash": "5f14a8dac5c26eb3",
+      "interfaceReprHash": null,
+      "sourceName": "lib/forge-std/src/StdMath.sol",
+      "imports": [],
+      "versionRequirement": ">=0.8.13, <0.9.0",
+      "artifacts": {
+        "stdMath": {
+          "0.8.30": {
+            "default": {
+              "path": "StdMath.sol/stdMath.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/forge-std/src/StdStorage.sol": {
+      "lastModificationDate": 1777431629952,
+      "contentHash": "841b0345e6acf8d0",
+      "interfaceReprHash": null,
+      "sourceName": "lib/forge-std/src/StdStorage.sol",
+      "imports": ["lib/forge-std/src/Vm.sol"],
+      "versionRequirement": ">=0.8.13, <0.9.0",
+      "artifacts": {
+        "stdStorage": {
+          "0.8.30": {
+            "default": {
+              "path": "StdStorage.sol/stdStorage.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        },
+        "stdStorageSafe": {
+          "0.8.30": {
+            "default": {
+              "path": "StdStorage.sol/stdStorageSafe.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/forge-std/src/StdStyle.sol": {
+      "lastModificationDate": 1777431629952,
+      "contentHash": "dd683e581612d9d7",
+      "interfaceReprHash": null,
+      "sourceName": "lib/forge-std/src/StdStyle.sol",
+      "imports": ["lib/forge-std/src/Vm.sol"],
+      "versionRequirement": ">=0.8.13, <0.9.0",
+      "artifacts": {
+        "StdStyle": {
+          "0.8.30": {
+            "default": {
+              "path": "StdStyle.sol/StdStyle.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/forge-std/src/StdUtils.sol": {
+      "lastModificationDate": 1777431629953,
+      "contentHash": "476c1e8becd32967",
+      "interfaceReprHash": null,
+      "sourceName": "lib/forge-std/src/StdUtils.sol",
+      "imports": [
+        "lib/forge-std/src/StdConstants.sol",
+        "lib/forge-std/src/Vm.sol",
+        "lib/forge-std/src/interfaces/IMulticall3.sol"
+      ],
+      "versionRequirement": ">=0.8.13, <0.9.0",
+      "artifacts": {
+        "StdUtils": {
+          "0.8.30": {
+            "default": {
+              "path": "StdUtils.sol/StdUtils.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/forge-std/src/Vm.sol": {
+      "lastModificationDate": 1777431629953,
+      "contentHash": "fdd8ff087a9975e2",
+      "interfaceReprHash": null,
+      "sourceName": "lib/forge-std/src/Vm.sol",
+      "imports": [],
+      "versionRequirement": ">=0.8.13, <0.9.0",
+      "artifacts": {
+        "Vm": {
+          "0.8.30": {
+            "default": {
+              "path": "Vm.sol/Vm.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        },
+        "VmSafe": {
+          "0.8.30": {
+            "default": {
+              "path": "Vm.sol/VmSafe.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/forge-std/src/console.sol": {
+      "lastModificationDate": 1777431629953,
+      "contentHash": "cbc8a541417333ad",
+      "interfaceReprHash": null,
+      "sourceName": "lib/forge-std/src/console.sol",
+      "imports": [],
+      "versionRequirement": ">=0.8.13, <0.9.0",
+      "artifacts": {
+        "console": {
+          "0.8.30": {
+            "default": {
+              "path": "console.sol/console.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/forge-std/src/console2.sol": {
+      "lastModificationDate": 1777431629953,
+      "contentHash": "fb84555cebe27360",
+      "interfaceReprHash": null,
+      "sourceName": "lib/forge-std/src/console2.sol",
+      "imports": ["lib/forge-std/src/console.sol"],
+      "versionRequirement": ">=0.8.13, <0.9.0",
+      "artifacts": {},
+      "seenByCompiler": true
+    },
+    "lib/forge-std/src/interfaces/IMulticall3.sol": {
+      "lastModificationDate": 1777431629956,
+      "contentHash": "731463c8fd01e759",
+      "interfaceReprHash": null,
+      "sourceName": "lib/forge-std/src/interfaces/IMulticall3.sol",
+      "imports": [],
+      "versionRequirement": ">=0.8.13, <0.9.0",
+      "artifacts": {
+        "IMulticall3": {
+          "0.8.30": {
+            "default": {
+              "path": "IMulticall3.sol/IMulticall3.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/forge-std/src/safeconsole.sol": {
+      "lastModificationDate": 1777431629956,
+      "contentHash": "075ad54247fa474a",
+      "interfaceReprHash": null,
+      "sourceName": "lib/forge-std/src/safeconsole.sol",
+      "imports": [],
+      "versionRequirement": ">=0.8.13, <0.9.0",
+      "artifacts": {
+        "safeconsole": {
+          "0.8.30": {
+            "default": {
+              "path": "safeconsole.sol/safeconsole.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts/contracts/interfaces/IERC1363.sol": {
+      "lastModificationDate": 1777427262255,
+      "contentHash": "59ed5524e1473d31",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts/contracts/interfaces/IERC1363.sol",
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC165.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC20.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+        "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol"
+      ],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "IERC1363": {
+          "0.8.30": {
+            "default": {
+              "path": "IERC1363.sol/IERC1363.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts/contracts/interfaces/IERC165.sol": {
+      "lastModificationDate": 1777427262259,
+      "contentHash": "805829082397c554",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts/contracts/interfaces/IERC165.sol",
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol"
+      ],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {},
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts/contracts/interfaces/IERC20.sol": {
+      "lastModificationDate": 1777427262259,
+      "contentHash": "e06072652dadcf6b",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts/contracts/interfaces/IERC20.sol",
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol"
+      ],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {},
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts/contracts/interfaces/IERC4626.sol": {
+      "lastModificationDate": 1777427262256,
+      "contentHash": "6c2689d4c2e0fee9",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts/contracts/interfaces/IERC4626.sol",
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol"
+      ],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "IERC4626": {
+          "0.8.30": {
+            "default": {
+              "path": "IERC4626.sol/IERC4626.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts/contracts/interfaces/IERC5267.sol": {
+      "lastModificationDate": 1777427262260,
+      "contentHash": "2a3e80957e542a52",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts/contracts/interfaces/IERC5267.sol",
+      "imports": [],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "IERC5267": {
+          "0.8.30": {
+            "default": {
+              "path": "IERC5267.sol/IERC5267.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts/contracts/interfaces/draft-IERC6093.sol": {
+      "lastModificationDate": 1777427262259,
+      "contentHash": "b4c751ae2d31ed77",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts/contracts/interfaces/draft-IERC6093.sol",
+      "imports": [],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "IERC1155Errors": {
+          "0.8.30": {
+            "default": {
+              "path": "draft-IERC6093.sol/IERC1155Errors.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        },
+        "IERC20Errors": {
+          "0.8.30": {
+            "default": {
+              "path": "draft-IERC6093.sol/IERC20Errors.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        },
+        "IERC721Errors": {
+          "0.8.30": {
+            "default": {
+              "path": "draft-IERC6093.sol/IERC721Errors.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol": {
+      "lastModificationDate": 1777427262255,
+      "contentHash": "ec804a04fd022058",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+      "imports": [],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "IERC20": {
+          "0.8.30": {
+            "default": {
+              "path": "IERC20.sol/IERC20.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol": {
+      "lastModificationDate": 1777427262256,
+      "contentHash": "6e350d223b821cc7",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol"
+      ],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "IERC20Metadata": {
+          "0.8.30": {
+            "default": {
+              "path": "IERC20Metadata.sol/IERC20Metadata.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Permit.sol": {
+      "lastModificationDate": 1777427262258,
+      "contentHash": "84b400a500981eaf",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Permit.sol",
+      "imports": [],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "IERC20Permit": {
+          "0.8.30": {
+            "default": {
+              "path": "IERC20Permit.sol/IERC20Permit.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol": {
+      "lastModificationDate": 1777427262254,
+      "contentHash": "98b74406aabb3d8f",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC1363.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC165.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC20.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+        "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol"
+      ],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "SafeERC20": {
+          "0.8.30": {
+            "default": {
+              "path": "SafeERC20.sol/SafeERC20.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts/contracts/utils/Panic.sol": {
+      "lastModificationDate": 1777427262260,
+      "contentHash": "cfb5098ef78673ff",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts/contracts/utils/Panic.sol",
+      "imports": [],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "Panic": {
+          "0.8.30": {
+            "default": {
+              "path": "Panic.sol/Panic.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts/contracts/utils/Strings.sol": {
+      "lastModificationDate": 1777427262261,
+      "contentHash": "63a545ec78abded0",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts/contracts/utils/Strings.sol",
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/utils/Panic.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol"
+      ],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "Strings": {
+          "0.8.30": {
+            "default": {
+              "path": "Strings.sol/Strings.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts/contracts/utils/cryptography/ECDSA.sol": {
+      "lastModificationDate": 1777427262257,
+      "contentHash": "cc1637e5abc4a30b",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts/contracts/utils/cryptography/ECDSA.sol",
+      "imports": [],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "ECDSA": {
+          "0.8.30": {
+            "default": {
+              "path": "ECDSA.sol/ECDSA.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts/contracts/utils/cryptography/MessageHashUtils.sol": {
+      "lastModificationDate": 1777427262260,
+      "contentHash": "3c81468078e7ecab",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts/contracts/utils/cryptography/MessageHashUtils.sol",
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/utils/Panic.sol",
+        "lib/openzeppelin-contracts/contracts/utils/Strings.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol"
+      ],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "MessageHashUtils": {
+          "0.8.30": {
+            "default": {
+              "path": "MessageHashUtils.sol/MessageHashUtils.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol": {
+      "lastModificationDate": 1777427262260,
+      "contentHash": "a95786011a8cb3b2",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+      "imports": [],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "IERC165": {
+          "0.8.30": {
+            "default": {
+              "path": "IERC165.sol/IERC165.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts/contracts/utils/math/Math.sol": {
+      "lastModificationDate": 1777427262256,
+      "contentHash": "f578cd1eb517fca5",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/utils/Panic.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol"
+      ],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "Math": {
+          "0.8.30": {
+            "default": {
+              "path": "Math.sol/Math.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol": {
+      "lastModificationDate": 1777427262257,
+      "contentHash": "5a907d9c96fd0da2",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol",
+      "imports": [],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "SafeCast": {
+          "0.8.30": {
+            "default": {
+              "path": "SafeCast.sol/SafeCast.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol": {
+      "lastModificationDate": 1777427262261,
+      "contentHash": "d7e482c0d6f136d7",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol",
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol"
+      ],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "SignedMath": {
+          "0.8.30": {
+            "default": {
+              "path": "SignedMath.sol/SignedMath.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/access/Ownable2StepUpgradeable.sol": {
+      "lastModificationDate": 1777427262258,
+      "contentHash": "cb677bd4247f4089",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts-upgradeable/contracts/access/Ownable2StepUpgradeable.sol",
+      "imports": [
+        "lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol"
+      ],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "Ownable2StepUpgradeable": {
+          "0.8.30": {
+            "default": {
+              "path": "Ownable2StepUpgradeable.sol/Ownable2StepUpgradeable.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol": {
+      "lastModificationDate": 1777427262260,
+      "contentHash": "26b4289f55358df5",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol",
+      "imports": [
+        "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol"
+      ],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "OwnableUpgradeable": {
+          "0.8.30": {
+            "default": {
+              "path": "OwnableUpgradeable.sol/OwnableUpgradeable.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol": {
+      "lastModificationDate": 1777427262257,
+      "contentHash": "6f3b98bf791c0f0c",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+      "imports": [],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "Initializable": {
+          "0.8.30": {
+            "default": {
+              "path": "Initializable.sol/Initializable.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/token/ERC20/ERC20Upgradeable.sol": {
+      "lastModificationDate": 1777427262256,
+      "contentHash": "1a446b5ef96a323a",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts-upgradeable/contracts/token/ERC20/ERC20Upgradeable.sol",
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/interfaces/draft-IERC6093.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol"
+      ],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "ERC20Upgradeable": {
+          "0.8.30": {
+            "default": {
+              "path": "ERC20Upgradeable.sol/ERC20Upgradeable.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/token/ERC20/extensions/ERC4626Upgradeable.sol": {
+      "lastModificationDate": 1777427262254,
+      "contentHash": "e1324ff5ed400f58",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts-upgradeable/contracts/token/ERC20/extensions/ERC4626Upgradeable.sol",
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC1363.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC165.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC20.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC4626.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/draft-IERC6093.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+        "lib/openzeppelin-contracts/contracts/utils/Panic.sol",
+        "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/token/ERC20/ERC20Upgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol"
+      ],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "ERC4626Upgradeable": {
+          "0.8.30": {
+            "default": {
+              "path": "ERC4626Upgradeable.sol/ERC4626Upgradeable.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol": {
+      "lastModificationDate": 1777427262259,
+      "contentHash": "2459bbe8cace6a48",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+      "imports": [
+        "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol"
+      ],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "ContextUpgradeable": {
+          "0.8.30": {
+            "default": {
+              "path": "ContextUpgradeable.sol/ContextUpgradeable.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/utils/NoncesUpgradeable.sol": {
+      "lastModificationDate": 1777427262259,
+      "contentHash": "87e0403be9ce5545",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts-upgradeable/contracts/utils/NoncesUpgradeable.sol",
+      "imports": [
+        "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol"
+      ],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "NoncesUpgradeable": {
+          "0.8.30": {
+            "default": {
+              "path": "NoncesUpgradeable.sol/NoncesUpgradeable.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/utils/PausableUpgradeable.sol": {
+      "lastModificationDate": 1777427262258,
+      "contentHash": "878bd4f789d4acb0",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts-upgradeable/contracts/utils/PausableUpgradeable.sol",
+      "imports": [
+        "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol"
+      ],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "PausableUpgradeable": {
+          "0.8.30": {
+            "default": {
+              "path": "PausableUpgradeable.sol/PausableUpgradeable.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/utils/cryptography/EIP712Upgradeable.sol": {
+      "lastModificationDate": 1777427262258,
+      "contentHash": "3a0be7832892f371",
+      "interfaceReprHash": null,
+      "sourceName": "lib/openzeppelin-contracts-upgradeable/contracts/utils/cryptography/EIP712Upgradeable.sol",
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC5267.sol",
+        "lib/openzeppelin-contracts/contracts/utils/Panic.sol",
+        "lib/openzeppelin-contracts/contracts/utils/Strings.sol",
+        "lib/openzeppelin-contracts/contracts/utils/cryptography/MessageHashUtils.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol"
+      ],
+      "versionRequirement": "^0.8.20",
+      "artifacts": {
+        "EIP712Upgradeable": {
+          "0.8.30": {
+            "default": {
+              "path": "EIP712Upgradeable.sol/EIP712Upgradeable.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "script/SimulateRecovery.s.sol": {
+      "lastModificationDate": 1777432629032,
+      "contentHash": "dad7169ee058a3fe",
+      "interfaceReprHash": null,
+      "sourceName": "script/SimulateRecovery.s.sol",
+      "imports": [
+        "lib/forge-std/src/Base.sol",
+        "lib/forge-std/src/Script.sol",
+        "lib/forge-std/src/StdChains.sol",
+        "lib/forge-std/src/StdCheats.sol",
+        "lib/forge-std/src/StdConstants.sol",
+        "lib/forge-std/src/StdJson.sol",
+        "lib/forge-std/src/StdMath.sol",
+        "lib/forge-std/src/StdStorage.sol",
+        "lib/forge-std/src/StdStyle.sol",
+        "lib/forge-std/src/StdUtils.sol",
+        "lib/forge-std/src/Vm.sol",
+        "lib/forge-std/src/console.sol",
+        "lib/forge-std/src/console2.sol",
+        "lib/forge-std/src/interfaces/IMulticall3.sol",
+        "lib/forge-std/src/safeconsole.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC1363.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC165.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC20.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC4626.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC5267.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/draft-IERC6093.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Permit.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+        "lib/openzeppelin-contracts/contracts/utils/Panic.sol",
+        "lib/openzeppelin-contracts/contracts/utils/Strings.sol",
+        "lib/openzeppelin-contracts/contracts/utils/cryptography/ECDSA.sol",
+        "lib/openzeppelin-contracts/contracts/utils/cryptography/MessageHashUtils.sol",
+        "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/access/Ownable2StepUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/token/ERC20/ERC20Upgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/token/ERC20/extensions/ERC4626Upgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/NoncesUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/PausableUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/cryptography/EIP712Upgradeable.sol",
+        "src/StakedYuzuUSD.sol",
+        "src/StakedYuzuUSDV2.sol",
+        "src/StakedYuzuUSDV3.sol",
+        "src/interfaces/IStakedYuzuUSDDefinitions.sol"
+      ],
+      "versionRequirement": "^0.8.30",
+      "artifacts": {
+        "IProxy": {
+          "0.8.30": {
+            "default": {
+              "path": "SimulateRecovery.s.sol/IProxy.json",
+              "build_id": "dc44b0584c990a28"
+            }
+          }
+        },
+        "IProxyAdmin": {
+          "0.8.30": {
+            "default": {
+              "path": "SimulateRecovery.s.sol/IProxyAdmin.json",
+              "build_id": "dc44b0584c990a28"
+            }
+          }
+        },
+        "SimulateRecovery": {
+          "0.8.30": {
+            "default": {
+              "path": "SimulateRecovery.s.sol/SimulateRecovery.json",
+              "build_id": "dc44b0584c990a28"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "src/StakedYuzuUSD.sol": {
+      "lastModificationDate": 1777427262254,
+      "contentHash": "5e059c85bafd0302",
+      "interfaceReprHash": null,
+      "sourceName": "src/StakedYuzuUSD.sol",
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC1363.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC165.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC20.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC4626.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC5267.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/draft-IERC6093.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Permit.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+        "lib/openzeppelin-contracts/contracts/utils/Panic.sol",
+        "lib/openzeppelin-contracts/contracts/utils/Strings.sol",
+        "lib/openzeppelin-contracts/contracts/utils/cryptography/ECDSA.sol",
+        "lib/openzeppelin-contracts/contracts/utils/cryptography/MessageHashUtils.sol",
+        "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/access/Ownable2StepUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/token/ERC20/ERC20Upgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/token/ERC20/extensions/ERC4626Upgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/NoncesUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/PausableUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/cryptography/EIP712Upgradeable.sol",
+        "src/interfaces/IStakedYuzuUSDDefinitions.sol"
+      ],
+      "versionRequirement": "^0.8.30",
+      "artifacts": {
+        "StakedYuzuUSD": {
+          "0.8.30": {
+            "default": {
+              "path": "StakedYuzuUSD.sol/StakedYuzuUSD.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "src/StakedYuzuUSDV2.sol": {
+      "lastModificationDate": 1777427262253,
+      "contentHash": "97a4d9894990cead",
+      "interfaceReprHash": null,
+      "sourceName": "src/StakedYuzuUSDV2.sol",
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC1363.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC165.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC20.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC4626.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC5267.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/draft-IERC6093.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Permit.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+        "lib/openzeppelin-contracts/contracts/utils/Panic.sol",
+        "lib/openzeppelin-contracts/contracts/utils/Strings.sol",
+        "lib/openzeppelin-contracts/contracts/utils/cryptography/ECDSA.sol",
+        "lib/openzeppelin-contracts/contracts/utils/cryptography/MessageHashUtils.sol",
+        "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/access/Ownable2StepUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/token/ERC20/ERC20Upgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/token/ERC20/extensions/ERC4626Upgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/NoncesUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/PausableUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/cryptography/EIP712Upgradeable.sol",
+        "src/StakedYuzuUSD.sol",
+        "src/interfaces/IStakedYuzuUSDDefinitions.sol"
+      ],
+      "versionRequirement": "^0.8.30",
+      "artifacts": {
+        "StakedYuzuUSDV2": {
+          "0.8.30": {
+            "default": {
+              "path": "StakedYuzuUSDV2.sol/StakedYuzuUSDV2.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "src/StakedYuzuUSDV3.sol": {
+      "lastModificationDate": 1777432620127,
+      "contentHash": "0ca633fd060930a2",
+      "interfaceReprHash": null,
+      "sourceName": "src/StakedYuzuUSDV3.sol",
+      "imports": [
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC1363.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC165.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC20.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC4626.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/IERC5267.sol",
+        "lib/openzeppelin-contracts/contracts/interfaces/draft-IERC6093.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Permit.sol",
+        "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+        "lib/openzeppelin-contracts/contracts/utils/Panic.sol",
+        "lib/openzeppelin-contracts/contracts/utils/Strings.sol",
+        "lib/openzeppelin-contracts/contracts/utils/cryptography/ECDSA.sol",
+        "lib/openzeppelin-contracts/contracts/utils/cryptography/MessageHashUtils.sol",
+        "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol",
+        "lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/access/Ownable2StepUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/token/ERC20/ERC20Upgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/token/ERC20/extensions/ERC4626Upgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/NoncesUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/PausableUpgradeable.sol",
+        "lib/openzeppelin-contracts-upgradeable/contracts/utils/cryptography/EIP712Upgradeable.sol",
+        "src/StakedYuzuUSD.sol",
+        "src/StakedYuzuUSDV2.sol",
+        "src/interfaces/IStakedYuzuUSDDefinitions.sol"
+      ],
+      "versionRequirement": "^0.8.30",
+      "artifacts": {
+        "StakedYuzuUSDV3": {
+          "0.8.30": {
+            "default": {
+              "path": "StakedYuzuUSDV3.sol/StakedYuzuUSDV3.json",
+              "build_id": "dc44b0584c990a28"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    },
+    "src/interfaces/IStakedYuzuUSDDefinitions.sol": {
+      "lastModificationDate": 1777427262255,
+      "contentHash": "2901c5849466fcdc",
+      "interfaceReprHash": null,
+      "sourceName": "src/interfaces/IStakedYuzuUSDDefinitions.sol",
+      "imports": [],
+      "versionRequirement": "^0.8.30",
+      "artifacts": {
+        "IStakedYuzuUSDDefinitions": {
+          "0.8.30": {
+            "default": {
+              "path": "IStakedYuzuUSDDefinitions.sol/IStakedYuzuUSDDefinitions.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        },
+        "IStakedYuzuUSDV2Definitions": {
+          "0.8.30": {
+            "default": {
+              "path": "IStakedYuzuUSDDefinitions.sol/IStakedYuzuUSDV2Definitions.json",
+              "build_id": "b499752dbf705158"
+            }
+          }
+        }
+      },
+      "seenByCompiler": true
+    }
+  },
+  "builds": ["b499752dbf705158", "dc44b0584c990a28"],
+  "profiles": {
+    "default": {
+      "solc": {
+        "optimizer": { "enabled": true, "runs": 200 },
+        "metadata": {
+          "useLiteralContent": false,
+          "bytecodeHash": "ipfs",
+          "appendCBOR": true
+        },
+        "outputSelection": {
+          "*": {
+            "*": [
+              "abi",
+              "evm.bytecode.object",
+              "evm.bytecode.sourceMap",
+              "evm.bytecode.linkReferences",
+              "evm.deployedBytecode.object",
+              "evm.deployedBytecode.sourceMap",
+              "evm.deployedBytecode.linkReferences",
+              "evm.deployedBytecode.immutableReferences",
+              "evm.methodIdentifiers",
+              "metadata"
+            ]
+          }
+        },
+        "evmVersion": "osaka",
+        "viaIR": true,
+        "libraries": {}
+      },
+      "vyper": {
+        "evmVersion": "osaka",
+        "outputSelection": {
+          "*": { "*": ["abi", "evm.bytecode", "evm.deployedBytecode"] }
+        }
+      }
+    }
+  },
+  "preprocessed": false,
+  "mocks": []
+}
