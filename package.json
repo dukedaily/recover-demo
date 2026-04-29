@@ -6,7 +6,10 @@
   },
   "scripts": {
     "format": "prettier --write \"**/*.{ts,js,json,md,yml,yaml}\"",
-    "format:check": "prettier --check \"**/*.{ts,js,json,md,yml,yaml}\""
+    "format:check": "prettier --check \"**/*.{ts,js,json,md,yml,yaml}\"",
+    "proxy:info": "PLASMA_RPC=https://rpc.plasma.to bun run scripts/get-proxy-admin.ts",
+    "build": "forge build",
+    "simulate:recovery": "forge script script/SimulateRecovery.s.sol:SimulateRecovery --fork-url https://rpc.plasma.to -vv"
   },
   "lint-staged": {
     "*.{ts,js,json,md,yml,yaml}": "prettier --write"
